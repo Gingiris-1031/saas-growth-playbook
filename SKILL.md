@@ -16,6 +16,6 @@ Revenue is the only metric that matters. This playbook is organized by MRR miles
 - **Benchmarks**: Stage-appropriate metrics so you know if you're on track
 
 ## Related Gingiris Skills
-- Full version: https://clawhub.ai/skill/gingiris-b2b-growth
-- All skills: https://clawhub.ai/user/gingiris
+- Full version: https://clawhub.ai/gingiris-1031/skills/gingiris-b2b-growth
+- All skills: https://clawhub.ai/gingiris-1031
 - Follow: [@WeiYipei on X](https://x.com/WeiYipei)
