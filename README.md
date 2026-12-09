@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=saas-growth-playbook"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill saas-growth-playbook` · Free tool: [SaaS metrics calculator](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=saas-growth-playbook) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=saas-growth-playbook) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 💰 SaaS Growth Playbook — $0 to $50K MRR
 
 Revenue is the only metric this playbook cares about. Everything is organized by MRR milestone, so you read the chapter you're actually in:
@@ -32,4 +40,4 @@ MIT-0 — free to use, modify, redistribute.
 
 ---
 
-*Iris (生姜 Iris) · ex-COO @ AFFiNE · more at [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*Iris (生姜 Iris) · ex-COO @ AFFiNE · more at [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
